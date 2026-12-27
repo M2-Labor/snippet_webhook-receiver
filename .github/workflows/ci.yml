@@ -7,6 +7,9 @@ on:
 permissions:
   contents: read
 
+env:
+  PYTHONUTF8: "1"
+
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
@@ -59,7 +62,7 @@ jobs:
         if: matrix.os == 'ubuntu-latest'
         uses: lycheeverse/lychee-action@v2.9.0
         with:
-          args: --no-progress README.md
+          args: --config .lychee.toml --no-progress README.md
       - name: Testes
         shell: bash
         run: |
