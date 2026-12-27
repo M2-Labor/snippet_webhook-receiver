@@ -1,0 +1,7 @@
+# Links locais/checkout autenticado não são verificáveis de fora (README/code blocks)
+exclude = [
+  "http://localhost.*",
+  "https://localhost.*",
+  "https://checkout\\.stripe\\.com/.*",
+  "https://dashboard\\.stripe\\.com/.*",
+]

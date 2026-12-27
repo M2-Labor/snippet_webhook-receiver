@@ -1,5 +1,7 @@
 # webhook-receiver
 
+[![CI](https://github.com/M2-Labor/snippet_webhook-receiver/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_webhook-receiver/actions/workflows/ci.yml)
+
 Servidor HTTP mínimo que recebe POST de webhook, imprime o payload e responde 200.
 
 ## Como rodar

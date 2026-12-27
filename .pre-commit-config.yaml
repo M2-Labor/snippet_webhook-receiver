@@ -1,0 +1,28 @@
+# Hooks locais espelhando o CI. Uso: pre-commit install && pre-commit run --all-files
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-json
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.16.1
+    hooks:
+      - id: ruff-check
+        args: [--fix]
+  - repo: local
+    hooks:
+      - id: pyright
+        name: pyright (type-check)
+        entry: npx --yes pyright
+        language: system
+        pass_filenames: false
+        files: '\.py$'
+      - id: markdownlint
+        name: markdownlint-cli2
+        entry: npx --yes markdownlint-cli2
+        language: system
+        files: '\.md$'
