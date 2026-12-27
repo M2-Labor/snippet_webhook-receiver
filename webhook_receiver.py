@@ -1,7 +1,7 @@
 """Servidor mínimo que recebe POST de webhook, imprime o payload e responde 200."""
 
-from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
+from http.server import BaseHTTPRequestHandler, HTTPServer
 
 
 class WebhookHandler(BaseHTTPRequestHandler):
@@ -27,7 +27,6 @@ class WebhookHandler(BaseHTTPRequestHandler):
 
     def log_message(self, format: str, *args) -> None:
         """Silencia o log padrão do http.server para deixar o output limpo."""
-        pass
 
 
 if __name__ == "__main__":
