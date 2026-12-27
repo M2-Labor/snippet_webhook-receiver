@@ -1,0 +1,37 @@
+# webhook-receiver
+
+Servidor HTTP mínimo que recebe POST de webhook, imprime o payload e responde 200.
+
+## Como rodar
+
+python webhook_receiver.py
+
+## Testar (em outro terminal)
+
+curl -X POST <http://localhost:8000> \
+  -H "Content-Type: application/json" \
+  -d '{"event":"payment.success","amount":100,"customer":"abc123"}'
+
+## O que prova
+
+- Entendo que webhook é um POST do servidor externo para o meu
+- Sei receber, ler `Content-Length`, parsear JSON e responder 200
+- Trato payload inválido sem quebrar o servidor
+- Sei testar localmente com `curl` sem depender de serviço externo
+
+## Output real
+
+Servidor ouvindo em <http://localhost:8000> (Ctrl+C para parar)
+
+WEBHOOK RECEBIDO:
+{
+  "event": "payment.success",
+  "amount": 100,
+  "customer": "abc123"
+}
+
+## Limitação
+
+Não valida assinatura (HMAC) nem autentica origem.
+Não persiste payload — apenas imprime no stdout.
+Próximo passo: validar `X-Signature` antes de processar (ver snippet 07).
