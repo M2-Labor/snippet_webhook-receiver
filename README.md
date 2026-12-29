@@ -1,6 +1,7 @@
 # webhook-receiver
 
 [![CI](https://github.com/M2-Labor/snippet_webhook-receiver/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_webhook-receiver/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-3%20passed-brightgreen)
 
 Servidor HTTP mínimo que recebe POST de webhook, imprime o payload e responde 200.
 
