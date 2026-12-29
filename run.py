@@ -22,7 +22,7 @@ def main() -> int:
     Returns:
         Código de saída do script alvo.
     """
-    return subprocess.call([sys.executable, str(TARGET_SCRIPT)])  # nosec B603 - args fixos
+    return subprocess.call([sys.executable, "-u", str(TARGET_SCRIPT)])  # nosec B603 - args fixos
 
 
 if __name__ == "__main__":
