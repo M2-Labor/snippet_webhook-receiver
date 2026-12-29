@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-label="webhook-receiver">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#17263b"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="900" height="170" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="170" fill="url(#bg)"/>
+    <circle cx="850" cy="10" r="120" fill="#34d399" fill-opacity="0.12"/>
+    <circle cx="36" cy="42" r="5" fill="#34d399"/>
+    <text x="50" y="47" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#34d399">INTEGRAÇÃO</text>
+    <text x="864" y="47" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#64748b">M2-Labor</text>
+    <text x="36" y="101" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">webhook-receiver</text>
+    <text x="36" y="133" font-family="ui-sans-serif, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#94a3b8">Recebe POST de webhook, valida payload e responde 200</text>
+    <text x="864" y="133" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#7c93ad">Python · 3 testes</text>
+    <rect x="0" y="166" width="900" height="4" fill="#34d399"/>
+  </g>
+</svg>
