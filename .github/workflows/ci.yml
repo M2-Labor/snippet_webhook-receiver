@@ -1,4 +1,4 @@
-name: CI
+name: CI 02/09 - webhook-receiver
 
 on:
   push:

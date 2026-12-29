@@ -6,6 +6,13 @@ Servidor HTTP mínimo que recebe POST de webhook, imprime o payload e responde 2
 
 ## Como rodar
 
+python run.py
+```
+
+O `run.py` executa `webhook_receiver.py` com o interpretador atual (stdlib only,
+sem venv). Equivale a:
+
+```bash
 python webhook_receiver.py
 
 ## Testar (em outro terminal)
@@ -36,4 +43,4 @@ WEBHOOK RECEBIDO:
 
 Não valida assinatura (HMAC) nem autentica origem.
 Não persiste payload — apenas imprime no stdout.
-Próximo passo: validar `X-Signature` antes de processar (ver snippet 07).
+Próximo passo: validar `X-Signature` antes de processar (ver `webhook-hmac-validator`).
