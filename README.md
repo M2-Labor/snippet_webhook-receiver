@@ -6,6 +6,7 @@ Servidor HTTP mínimo que recebe POST de webhook, imprime o payload e responde 2
 
 ## Como rodar
 
+```bash
 python run.py
 ```
 
@@ -14,6 +15,7 @@ sem venv). Equivale a:
 
 ```bash
 python webhook_receiver.py
+```
 
 ## Testar (em outro terminal)
 
